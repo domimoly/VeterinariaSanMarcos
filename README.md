@@ -8,7 +8,7 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Responsive](https://img.shields.io/badge/Dise%C3%B1o-Responsive-2ea44f?style=for-the-badge)
-![Status](https://img.shields.io/badge/Estado-En%20desarrollo-yellow?style=for-the-badge)
+![Status](https://img.shields.io/badge/Estado-Primera%20versi%C3%B3n-6c757d?style=for-the-badge)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 La interfaz está pensada para tres tipos de personas: el **tutor de una mascota**, que necesita agendar horas y revisar el historial de su mascota sin llamar por teléfono; el **personal de la clínica**, que gestiona la atención diaria; y quien simplemente quiere conocer los servicios de la veterinaria.
 
-> Este repositorio corresponde al frontend estático del proyecto. La lógica de negocio (autenticación, roles y persistencia de datos) se conectará a los microservicios backend descritos en la sección [Contexto del proyecto](#-contexto-del-proyecto) próximamente.
+> Esta es la **primera versión**, un sitio estático sin backend. El proyecto continuó en [VeterinariaSanMarcosReact](https://github.com/domimoly/VeterinariaSanMarcosReact) (frontend final) y [VeterinariaSanMarcosBackend](https://github.com/domimoly/VeterinariaSanMarcosBackend) (microservicios).
 
 ---
 
@@ -44,21 +44,21 @@ El proyecto busca resolver eso mediante una aplicación donde:
 - Los dueños reciben aviso antes del vencimiento de una vacuna.
 - La clínica genera reportes de atención sin revisar archivadores.
 
-La solución completa contempla un backend de **microservicios en Spring Boot** con base de datos relacional, comunicación vía **API REST/JSON**, autenticación con roles y un mapa interactivo (Leaflet / Google Maps) para ubicar la clínica.
+La versión final incluye un backend de **microservicios en Spring Boot** con base de datos relacional, comunicación vía **API REST/JSON**, autenticación con roles y un mapa interactivo (Leaflet / Google Maps) para ubicar la clínica.
 
 ---
 
 ## Características principales
 
-| | Característica | Descripción |
-|---|---|---|
+| Característica | Descripción |
+|---|---|
 | **Diseño responsivo** | Interfaz adaptable a móviles (≥360px), tablets (≥768px) y escritorio (≥1280px). |
 | **CSS modular** | Estilos separados por sección (`style`, `servicios`, `blogs`, etc.) para mantener el código ordenado. |
 | **Catálogo de servicios** | Vistas detalladas para Consultas, Cirugías, Vacunas, Exámenes y Desparasitación. |
 | **Blog educativo** | Artículos enfocados en la tenencia responsable de mascotas. |
 | **Formularios estructurados** | Contacto, inicio de sesión, registro y perfil de usuario. |
 | **Accesibilidad** | HTML5 semántico y atributos ARIA. |
-| **Tienda y carrito** | Módulo e-commerce en desarrollo para venta de productos veterinarios. |
+| **Tienda y carrito** | Maqueta de la tienda para la venta de productos veterinarios. |
 
 ---
 
@@ -97,7 +97,7 @@ VeterinariaSanMarcos/
 ├── login.html                     → Autenticación de usuarios
 ├── registro.html                  → Creación de cuentas
 ├── mi-perfil.html                 → Perfil del usuario autenticado
-├── tienda.html                    → Catálogo e-commerce (en desarrollo)
+├── tienda.html                    → Catálogo e-commerce (maqueta)
 ├── carrito.html                   → Carrito de compras
 └── README.md
 ```
@@ -133,13 +133,11 @@ Abre la carpeta en Visual Studio Code y usa la extensión **Live Server** para v
 
 ---
 
-## Próximas mejoras
+## Versión final
 
-- [ ] Integración con backend de microservicios (Spring Boot + API REST)
-- [ ] Autenticación real y control de acceso basado en roles (RBAC)
-- [ ] Mapa interactivo con la ubicación de la clínica
-- [ ] Flujo completo de solicitud y confirmación de citas
-- [ ] Historial de vacunación con notificaciones de vencimiento
-- [ ] Finalizar módulo de tienda y carrito de compras
+Lo que quedó pendiente aquí se hizo en la versión en React: conexión con microservicios, inicio de sesión con roles, mapa de la clínica, agenda de citas, fichas clínicas con vacunas y tienda con carrito.
+
+- Frontend: [VeterinariaSanMarcosReact](https://github.com/domimoly/VeterinariaSanMarcosReact)
+- Backend: [VeterinariaSanMarcosBackend](https://github.com/domimoly/VeterinariaSanMarcosBackend)
 
 ---
