@@ -24,7 +24,7 @@
 
 ## Sobre el proyecto
 
-**Veterinaria San Marcos** Simula la plataforma web de una clínica veterinaria real ubicada en Rancagua, con el objetivo de digitalizar procesos que hoy se realizan en papel: agendamiento de citas, fichas clínicas y control de vacunación.
+**Veterinaria San Marcos** simula la plataforma web de una clínica veterinaria real ubicada en Rancagua, con el objetivo de digitalizar procesos que hoy se realizan en papel: agendamiento de citas, fichas clínicas y control de vacunación.
 
 La interfaz está pensada para tres tipos de personas: el **tutor de una mascota**, que necesita agendar horas y revisar el historial de su mascota sin llamar por teléfono; el **personal de la clínica**, que gestiona la atención diaria; y quien simplemente quiere conocer los servicios de la veterinaria.
 
